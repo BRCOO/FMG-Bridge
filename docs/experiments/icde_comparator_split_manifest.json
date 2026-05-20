@@ -1,0 +1,25 @@
+{
+  "name": "patient_split_v1_public",
+  "group_key": "subject_id",
+  "membership_unit": "episode_id",
+  "source_dataset": "<local prepared MIMIC-IV event-store root>",
+  "seed": 11,
+  "policy": {
+    "grouping": "patient-disjoint",
+    "train_selection": "deterministic grouped shuffle by seed",
+    "validation_selection": "deterministic grouped shuffle by seed",
+    "test_selection": "deterministic grouped shuffle by seed",
+    "public_release_note": "The public artifact reports split counts and contract settings only. Patient-level episode membership is not redistributed."
+  },
+  "counts": {
+    "episodes_train": 256,
+    "episodes_val": 144,
+    "episodes_test": 100,
+    "episodes_total": 500
+  },
+  "reconstruction": {
+    "script": "scripts/freeze_icde_comparator_split_manifest.py",
+    "requires_local_data": true,
+    "local_output": "docs/experiments/icde_comparator_split_manifest.local.json"
+  }
+}

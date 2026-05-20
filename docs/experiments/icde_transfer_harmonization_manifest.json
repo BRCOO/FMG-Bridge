@@ -1,0 +1,5 @@
+{
+  "shared_feature_order": ["HR", "RR", "SpO2", "MAP", "Lactate", "Creatinine", "vasopressor_on"],
+  "unit_normalization": {"Lactate": "mmol/L"},
+  "report_fields": ["dropped_feature_count", "retained_dimension_ratio", "prevalence_shift"]
+}

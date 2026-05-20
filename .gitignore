@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+.env
+configs/data_paths.local.json
+runs/
+data/
+tmp/
+*.log
+!artifacts/evidence/*.log

@@ -1,0 +1,7 @@
+﻿{
+  "mimic_iv_root": "D:/path/to/mimic-iv",
+  "eicu_root": "D:/path/to/eicu-collaborative-research-database",
+  "hirid_root": "D:/path/to/hirid",
+  "prepared_event_store": "D:/path/to/prepared/event_store",
+  "output_root": "./runs"
+}

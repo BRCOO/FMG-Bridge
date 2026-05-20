@@ -1,0 +1,48 @@
+{
+  "contract": {
+    "audit_name": "event_store_profiler_v1",
+    "input": "<local prepared MIMIC-IV event-store root>",
+    "limit": 5000,
+    "scope": "event_store_anchor_index_profiler_not_full_candidate_mining",
+    "definition": "Observed events are non-missing matrix cells after loading each processed episode and its missing-mask file."
+  },
+  "row": {
+    "episodes": 5000,
+    "patients": 324,
+    "stays": 324,
+    "anchors": 5000,
+    "features": 18,
+    "observed_events": 527818,
+    "matrix_cells": 1108890,
+    "missing_cells": 581072,
+    "firing_matrix_density_proxy": 0.47598769941112284,
+    "load_seconds": 9.536443399999825,
+    "peak_memory_mb": 7.381717681884766,
+    "matrix_file_mb": 9.070510864257812,
+    "mask_file_mb": 1.6678714752197266,
+    "skipped_missing_files": 0,
+    "episode_type_counts": {
+      "positive": 1881,
+      "control": 3119
+    },
+    "anchor_kind_counts": {
+      "initiation": 357,
+      "escalation": 4643
+    },
+    "time_steps_distribution": {
+      "1": 34,
+      "2": 63,
+      "3": 47,
+      "4": 50,
+      "5": 47,
+      "6": 42,
+      "7": 44,
+      "8": 39,
+      "9": 26,
+      "10": 23,
+      "11": 24,
+      "12": 24,
+      "13": 4537
+    }
+  }
+}

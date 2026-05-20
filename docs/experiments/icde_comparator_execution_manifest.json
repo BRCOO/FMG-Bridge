@@ -1,0 +1,20 @@
+{
+  "top_k": 10,
+  "bridge_encoding": "binary",
+  "logistic_probe_grid": [0.01, 0.1, 1.0, 10.0],
+  "bridge_selection_metric": "auprc",
+  "bridge_selection_rule": "best_validation_score",
+  "calibration_method": "none",
+  "time_discretization": "relative_1h_bin",
+  "gap_rule": "carry_gap_steps",
+  "candidate_budget_cap": 2000,
+  "mining_contract_name": "icde_mining_contract.json",
+  "internal_input_dir": "<local prepared MIMIC-IV event-store root>",
+  "external_cohort_configs": [
+    "docs/experiments/external_transfer_cohorts.hircid.json"
+  ],
+  "seed_panel": [11, 17, 23, 29, 31, 37, 41, 43, 47, 53],
+  "stress_profile": "icde_locked_v1",
+  "split_manifest_name": "patient_split_v1",
+  "transfer_manifest_name": "icde_transfer_harmonization_manifest.json"
+}
